@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "name": "100",
+      "contrast": 75,
+      "chroma": 0.01,
+      "chromaCap": 0.01
+    },
+    {
+      "name": "150",
+      "contrast": 50,
+      "chroma": 0.01,
+      "chromaCap": 0.01
+    },
+    {
+      "name": "200",
+      "contrast": 30,
+      "chroma": 0.01,
+      "chromaCap": 0.01
+    },
+    {
+      "name": "250",
+      "contrast": 15,
+      "chroma": 0.01,
+      "chromaCap": 0.01
+    },
+    {
+      "name": "350",
+      "contrast": 75,
+      "chroma": 0.05468749999999999,
+      "chromaCap": 0.15
+    },
+    {
+      "name": "400",
+      "contrast": 60,
+      "chroma": 0.09843749999999998,
+      "chromaCap": 0.15
+    },
+    {
+      "name": "450",
+      "contrast": 45,
+      "chroma": 0.1203125,
+      "chromaCap": 0.15
+    },
+    {
+      "name": "500",
+      "contrast": 30,
+      "chroma": 0.1046875,
+      "chromaCap": 0.15
+    },
+    {
+      "name": "550",
+      "contrast": 15,
+      "chroma": 0.08593749999999999,
+      "chromaCap": 0.15
+    },
+    {
+      "name": "600",
+      "contrast": 15,
+      "chroma": 0.125,
+      "chromaCap": 0.15
+    },
+    {
+      "name": "650",
+      "contrast": 30,
+      "chroma": 0.1125,
+      "chromaCap": 0.15
+    },
+    {
+      "name": "700",
+      "contrast": 45,
+      "chroma": 0.09374999999999999,
+      "chromaCap": 0.15
+    },
+    {
+      "name": "750",
+      "contrast": 60,
+      "chroma": 0.07343749999999999,
+      "chromaCap": 0.15
+    },
+    {
+      "name": "800",
+      "contrast": 75,
+      "chroma": 0.045312500000000006,
+      "chromaCap": 0.15
+    },
+    {
+      "name": "900",
+      "contrast": 15,
+      "chroma": 0.01,
+      "chromaCap": 0.01
+    },
+    {
+      "name": "950",
+      "contrast": 30,
+      "chroma": 0.01,
+      "chromaCap": 0.01
+    },
+    {
+      "name": "1000",
+      "contrast": 50,
+      "chroma": 0.01,
+      "chromaCap": 0.01
+    },
+    {
+      "name": "1050",
+      "contrast": 75,
+      "chroma": 0.01,
+      "chromaCap": 0.01
+    }
+  ],
+  "hues": [
+    {
+      "name": "Red",
+      "angle": 20
+    },
+    {
+      "name": "Bronze",
+      "angle": 60
+    },
+    {
+      "name": "Yellow",
+      "angle": 100
+    },
+    {
+      "name": "Lime",
+      "angle": 140
+    },
+    {
+      "name": "Cyan",
+      "angle": 190
+    },
+    {
+      "name": "Azure",
+      "angle": 245
+    },
+    {
+      "name": "Lavender",
+      "angle": 290
+    },
+    {
+      "name": "Fuchsia",
+      "angle": 320
+    }
+  ],
+  "settings": {
+    "contrastModel": "apca",
+    "directionMode": "fgToBg",
+    "chromaMode": "even",
+    "bgColorLight": "#cbd4cb",
+    "bgColorDark": "#383f38",
+    "bgLightStart": 9,
+    "colorSpace": "srgb"
+  }
+}

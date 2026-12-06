@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">Polana color scheme</title>
+  <desc id="desc">Palette swatches for the Polana color scheme: background, foreground levels, normal colors, saturated colors, and bright colors.</desc>
+
+  <rect width="1920" height="1080" fill="#383f38"/>
+
+  <g id="g64" font-family="'Monaspace Neon Frozen', monospace">
+    <text x="80" y="126.5" fill="#d6dbd5" font-size="64" font-weight="700">Polana</text>
+
+    <!-- Background & foreground -->
+    <text x="80" y="222" fill="#858a84" font-size="18" letter-spacing="2.5">BACKGROUND &amp; FOREGROUND</text>
+
+    <rect x="80" y="236" width="206" height="140" rx="10" fill="#383f38" stroke="#656a64"/>
+    <text x="100" y="294" fill="#d6dbd5" font-size="22" font-weight="600">bg_0</text>
+    <text x="100" y="336" fill="#d6dbd5" font-size="17" opacity="0.8">#383f38</text>
+
+    <rect x="302" y="236" width="206" height="140" rx="10" fill="#d6dbd5"/>
+    <text x="322" y="294" fill="#383f38" font-size="22" font-weight="600">fg_0</text>
+    <text x="322" y="336" fill="#383f38" font-size="17" opacity="0.8">#d6dbd5</text>
+
+    <rect x="524" y="236" width="206" height="140" rx="10" fill="#acb1ab"/>
+    <text x="544" y="294" fill="#383f38" font-size="22" font-weight="600">fg_1</text>
+    <text x="544" y="336" fill="#383f38" font-size="17" opacity="0.8">#acb1ab</text>
+
+    <rect x="746" y="236" width="206" height="140" rx="10" fill="#858a84"/>
+    <text x="766" y="294" fill="#383f38" font-size="22" font-weight="600">fg_2</text>
+    <text x="766" y="336" fill="#383f38" font-size="17" opacity="0.8">#858a84</text>
+
+    <rect x="968" y="236" width="206" height="140" rx="10" fill="#656a64"/>
+    <text x="988" y="294" fill="#d6dbd5" font-size="22" font-weight="600">fg_3</text>
+    <text x="988" y="336" fill="#d6dbd5" font-size="17" opacity="0.8">#656a64</text>
+
+    <!-- Normal colors -->
+    <text x="80" y="430" fill="#858a84" font-size="18" letter-spacing="2.5">NORMAL</text>
+
+    <rect x="80" y="444" width="206" height="140" rx="10" fill="#feabaa"/>
+    <text x="100" y="502" fill="#383f38" font-size="22" font-weight="600">red</text>
+    <text x="100" y="544" fill="#383f38" font-size="17" opacity="0.8">#feabaa</text>
+
+    <rect x="302" y="444" width="206" height="140" rx="10" fill="#f2b481"/>
+    <text x="322" y="502" fill="#383f38" font-size="22" font-weight="600">bronze</text>
+    <text x="322" y="544" fill="#383f38" font-size="17" opacity="0.8">#f2b481</text>
+
+    <rect x="524" y="444" width="206" height="140" rx="10" fill="#cec275"/>
+    <text x="544" y="502" fill="#383f38" font-size="22" font-weight="600">yellow</text>
+    <text x="544" y="544" fill="#383f38" font-size="17" opacity="0.8">#cec275</text>
+
+    <rect x="746" y="444" width="206" height="140" rx="10" fill="#9cce91"/>
+    <text x="766" y="502" fill="#383f38" font-size="22" font-weight="600">lime</text>
+    <text x="766" y="544" fill="#383f38" font-size="17" opacity="0.8">#9cce91</text>
+
+    <rect x="968" y="444" width="206" height="140" rx="10" fill="#67d1ca"/>
+    <text x="988" y="502" fill="#383f38" font-size="22" font-weight="600">cyan</text>
+    <text x="988" y="544" fill="#383f38" font-size="17" opacity="0.8">#67d1ca</text>
+
+    <rect x="1190" y="444" width="206" height="140" rx="10" fill="#88c7fb"/>
+    <text x="1210" y="502" fill="#383f38" font-size="22" font-weight="600">azure</text>
+    <text x="1210" y="544" fill="#383f38" font-size="17" opacity="0.8">#88c7fb</text>
+
+    <rect x="1412" y="444" width="206" height="140" rx="10" fill="#c2b8ff"/>
+    <text x="1432" y="502" fill="#383f38" font-size="22" font-weight="600">lavender</text>
+    <text x="1432" y="544" fill="#383f38" font-size="17" opacity="0.8">#c2b8ff</text>
+
+    <rect x="1634" y="444" width="206" height="140" rx="10" fill="#e1b0ec"/>
+    <text x="1654" y="502" fill="#383f38" font-size="22" font-weight="600">fuchsia</text>
+    <text x="1654" y="544" fill="#383f38" font-size="17" opacity="0.8">#e1b0ec</text>
+
+    <!-- Saturated colors -->
+    <text x="80" y="638" fill="#858a84" font-size="18" letter-spacing="2.5">SATURATED</text>
+
+    <rect x="80" y="652" width="206" height="140" rx="10" fill="#ec8a8a"/>
+    <text x="100" y="710" fill="#383f38" font-size="22" font-weight="600">red_sat</text>
+    <text x="100" y="752" fill="#383f38" font-size="17" opacity="0.8">#ec8a8a</text>
+
+    <rect x="302" y="652" width="206" height="140" rx="10" fill="#df9554"/>
+    <text x="322" y="710" fill="#383f38" font-size="22" font-weight="600">bronze_sat</text>
+    <text x="322" y="752" fill="#383f38" font-size="17" opacity="0.8">#df9554</text>
+
+    <rect x="524" y="652" width="206" height="140" rx="10" fill="#b7a743"/>
+    <text x="544" y="710" fill="#383f38" font-size="22" font-weight="600">yellow_sat</text>
+    <text x="544" y="752" fill="#383f38" font-size="17" opacity="0.8">#b7a743</text>
+
+    <rect x="746" y="652" width="206" height="140" rx="10" fill="#78b56b"/>
+    <text x="766" y="710" fill="#383f38" font-size="22" font-weight="600">lime_sat</text>
+    <text x="766" y="752" fill="#383f38" font-size="17" opacity="0.8">#78b56b</text>
+
+    <rect x="968" y="652" width="206" height="140" rx="10" fill="#0db8b1"/>
+    <text x="988" y="710" fill="#383f38" font-size="22" font-weight="600">cyan_sat</text>
+    <text x="988" y="752" fill="#383f38" font-size="17" opacity="0.8">#0db8b1</text>
+
+    <rect x="1190" y="652" width="206" height="140" rx="10" fill="#5eaceb"/>
+    <text x="1210" y="710" fill="#383f38" font-size="22" font-weight="600">azure_sat</text>
+    <text x="1210" y="752" fill="#383f38" font-size="17" opacity="0.8">#5eaceb</text>
+
+    <rect x="1412" y="652" width="206" height="140" rx="10" fill="#a79bef"/>
+    <text x="1432" y="710" fill="#383f38" font-size="22" font-weight="600">lavender_sat</text>
+    <text x="1432" y="752" fill="#383f38" font-size="17" opacity="0.8">#a79bef</text>
+
+    <rect x="1634" y="652" width="206" height="140" rx="10" fill="#cc90d9"/>
+    <text x="1654" y="710" fill="#383f38" font-size="22" font-weight="600">fuchsia_sat</text>
+    <text x="1654" y="752" fill="#383f38" font-size="17" opacity="0.8">#cc90d9</text>
+
+    <!-- Bright colors -->
+    <text x="80" y="846" fill="#858a84" font-size="18" letter-spacing="2.5">BRIGHT</text>
+
+    <rect x="80" y="860" width="206" height="140" rx="10" fill="#ffcecd"/>
+    <text x="100" y="918" fill="#383f38" font-size="22" font-weight="600">red_br</text>
+    <text x="100" y="960" fill="#383f38" font-size="17" opacity="0.8">#ffcecd</text>
+
+    <rect x="302" y="860" width="206" height="140" rx="10" fill="#f7d3b7"/>
+    <text x="322" y="918" fill="#383f38" font-size="22" font-weight="600">bronze_br</text>
+    <text x="322" y="960" fill="#383f38" font-size="17" opacity="0.8">#f7d3b7</text>
+
+    <rect x="524" y="860" width="206" height="140" rx="10" fill="#e1dbb1"/>
+    <text x="544" y="918" fill="#383f38" font-size="22" font-weight="600">yellow_br</text>
+    <text x="544" y="960" fill="#383f38" font-size="17" opacity="0.8">#e1dbb1</text>
+
+    <rect x="746" y="860" width="206" height="140" rx="10" fill="#c6e2c0"/>
+    <text x="766" y="918" fill="#383f38" font-size="22" font-weight="600">lime_br</text>
+    <text x="766" y="960" fill="#383f38" font-size="17" opacity="0.8">#c6e2c0</text>
+
+    <rect x="968" y="860" width="206" height="140" rx="10" fill="#afe4df"/>
+    <text x="988" y="918" fill="#383f38" font-size="22" font-weight="600">cyan_br</text>
+    <text x="988" y="960" fill="#383f38" font-size="17" opacity="0.8">#afe4df</text>
+
+    <rect x="1190" y="860" width="206" height="140" rx="10" fill="#bcdefb"/>
+    <text x="1210" y="918" fill="#383f38" font-size="22" font-weight="600">azure_br</text>
+    <text x="1210" y="960" fill="#383f38" font-size="17" opacity="0.8">#bcdefb</text>
+
+    <rect x="1412" y="860" width="206" height="140" rx="10" fill="#dad6fe"/>
+    <text x="1432" y="918" fill="#383f38" font-size="22" font-weight="600">lavender_br</text>
+    <text x="1432" y="960" fill="#383f38" font-size="17" opacity="0.8">#dad6fe</text>
+
+    <rect x="1634" y="860" width="206" height="140" rx="10" fill="#ecd1f3"/>
+    <text x="1654" y="918" fill="#383f38" font-size="22" font-weight="600">fuchsia_br</text>
+    <text x="1654" y="960" fill="#383f38" font-size="17" opacity="0.8">#ecd1f3</text>
+  </g>
+</svg>
